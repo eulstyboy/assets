@@ -1,0 +1,5 @@
+anthropic>=2.25,<3
+faster-whisper>=1.2.1,<2
+av<18  # faster-whisper 1.2.1 ne lit plus l'audio avec les versions suivantes
+python-dotenv>=1.0
+python-telegram-bot>=22.8,<23
